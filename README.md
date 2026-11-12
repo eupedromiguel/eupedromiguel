@@ -1,21 +1,18 @@
 <div align="center">
 
-  <img src="https://github.com/eupedromiguel/eupedromiguel/blob/main/CAPA%20GIT%20HUB.png" alt="Banner" width="100%" />
+  ██████╗ ███████╗██████╗ ██████╗  ██████╗     .-"""""-.
+██╔══██╗██╔════╝██╔══██╗██╔══██╗██╔═══██╗    / 0 1 0 1 \
+██████╔╝█████╗  ██║  ██║██████╔╝██║   ██║   | 1 0 1 1 0 |
+██╔═══╝ ██╔══╝  ██║  ██║██╔══██╗██║   ██║    \ 0 1 1 0 /
+██║     ███████╗██████╔╝██║  ██║╚██████╔╝     '-.....-'\\
+╚═╝     ╚══════╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝               \\
 
   <hr/>
-  <h3>Desenvolvedor Full-Stack focado em produtos web modernos.</h3>
+  <h3>Segurança da informação • Redes de computadores • Sistemas operacionais • Suporte técnico • Computação em nuvem</h3>
   <br/>
   <p>
 
-    Técnico em Analise e desenvolvimento de sistemas, com base técnica construída a partir de projetos práticos e estudo contínuo. 
-    Trago experiência prévia em produção musical, onde desenvolvi forte atenção a detalhes, organização de projetos complexos e responsabilidade técnica. 
-    
-    Atualmente graduando Segurança da Informação e Defesa Cibernética e desenvolvendo projetos web full stack. 
-    
-    Tenho foco em código limpo, arquitetura organizada, segurança e manutenibilidade.
-    Costumo trabalhar sempre apoiado em documentação oficial, boas práticas e preocupação com escalabilidade. 
-    Busco transformar requisitos reais em soluções técnicas estáveis e bem estruturadas.
-    Busco oportunidades para contribuir com projetos reais, evoluir tecnicamente e aprofundar minha atuação como desenvolvedor.
+    Profissional de TI com atuação em suporte técnico, infraestrutura e redes, em transição direcionada para segurança da informação. Atuo em uma consultoria de TI com suporte a endpoints, administração de redes e diagnóstico de sistemas, com exposição pontual a análise de malware e resposta a incidentes. Formação em andamento em Segurança da Informação e Defesa Cibernética (INFNET), técnico em Análise e Desenvolvimento de Sistemas, e certificações Google Cybersecurity Certificate e ISO/IEC 27001:2022. Antes da transição, atuei por 10 anos como produtor musical, o que desenvolveu disciplina e capacidade de atuação sob pressão em projetos complexos. Busco oportunidades em operações de TI, redes, infraestrutura ou desenvolvimento seguro.
 
   </p>
 
