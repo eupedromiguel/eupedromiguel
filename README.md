@@ -22,6 +22,7 @@
 
    01010000  [AUTH: VERIFIED]  --->  (o==o)  <---  [FIREWALL: ACTIVE]  10101110
    11001010  --/\/--/\/--/\/--       | |       --/\/--/\/--/\/--       01101001```
+```
 
 <h3>Segurança da informação • Redes de computadores • Sistemas operacionais • Computação em nuvem</h3>
 
